@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kdemarest.lens",
+      "sha256_cert_fingerprints": ["49:BC:8E:72:1D:40:88:E1:9E:27:DC:48:E0:C8:AC:E1:82:FF:82:43:C9:5C:DF:D3:19:C6:2E:5D:72:8E:36:31"]
+    }
+  }
+]
